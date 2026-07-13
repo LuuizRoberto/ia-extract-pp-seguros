@@ -1,3 +1,4 @@
 google-genai
-logging
-pandas 
+python-dotenv
+requests
+google-auth
